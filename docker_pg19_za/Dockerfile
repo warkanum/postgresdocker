@@ -1,6 +1,6 @@
 # Use the official PostgreSQL image with Alpine Linux as the base image
-# PostgreSQL 19 is still in beta upstream; switch to 19-alpine once it is GA
-ARG PG_IMAGE_TAG=19beta4-alpine
+# Tracks the latest PostgreSQL 19 patch release
+ARG PG_IMAGE_TAG=19-alpine
 FROM docker.io/library/postgres:${PG_IMAGE_TAG} as pgdocker-base
 
 # Pinned extension versions for reproducible builds

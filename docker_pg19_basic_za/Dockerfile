@@ -1,8 +1,8 @@
 # Use the official PostgreSQL image with Alpine Linux as the base image
 # Basic variant: TimescaleDB, pg_textsearch, PostGIS and pgRouting are left out
 # (no or beta PG19 support upstream, or heavy GDAL/PROJ/GEOS/Boost builds).
-# PostgreSQL 19 is still in beta upstream; switch to 19-alpine once it is GA
-ARG PG_IMAGE_TAG=19beta4-alpine
+# Tracks the latest PostgreSQL 19 patch release
+ARG PG_IMAGE_TAG=19-alpine
 FROM docker.io/library/postgres:${PG_IMAGE_TAG} as pgdocker-base
 
 # Set the timezone to Africa/Johannesburg

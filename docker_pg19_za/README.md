@@ -1,6 +1,6 @@
 # PostgreSQL 19 Docker Image (ZA)
 
-PostgreSQL 19.4 on Alpine Linux with South African locale (`en_ZA.utf8`), timezone (`Africa/Johannesburg`), SSL, and pre-installed extensions. The Dockerfile uses `postgres:19-alpine`, so rebuilds will track newer PostgreSQL 19 patch releases as they become available.
+PostgreSQL 19 on Alpine Linux with South African locale (`en_ZA.utf8`), timezone (`Africa/Johannesburg`), SSL, and pre-installed extensions. The Dockerfile uses `postgres:19-alpine`, so rebuilds will track newer PostgreSQL 19 patch releases as they become available.
 
 ## Defaults
 
